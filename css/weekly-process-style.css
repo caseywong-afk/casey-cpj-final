@@ -379,6 +379,17 @@ main a:hover {
   margin-bottom: 10px;
 }
 
+.row .body video {
+  width: 100%;
+  height: auto;
+  display: block;
+  opacity: 0.8;
+  margin-bottom: 10px;
+  aspect-ratio: 16 / 9;  
+  object-fit: contain;    
+  /* background: #eee;       optional: fills the letterbox bars */
+}
+
 .row .label {
   grid-column: 1/ 6;
   /* font-family: "ojuju", sans-serif; */
