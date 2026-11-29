@@ -392,7 +392,7 @@ main a:hover {
 
 .row .label {
   grid-column: 1/ 6;
-  /* font-family: "ojuju", sans-serif; */
+  font-family: "scatterplot-vf", sans-serif;
   font-size: 32px;
   line-height: 1.3;
   color: var(--ink);
